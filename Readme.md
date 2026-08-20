@@ -40,6 +40,6 @@ Stone-Paper-Scissors-Game/
 
 ## 👨‍💻 Author
 
-**MD Taha Hasan**
+**Md Taha Hasan**
 
 Built with ❤️ using HTML, CSS & JavaScript.
